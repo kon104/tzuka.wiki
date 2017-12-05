@@ -6,7 +6,7 @@
 
 |データマッピング前|完成イメージ|
 |------------------|------------|
-|![](https://raw.githubusercontent.com/kon104/tzuka/master/qgis/takarazuka-area-elementary-white.png)|![](https://raw.githubusercontent.com/kon104/tzuka/master/qgis/takarazuka-area-elementary-heat.png)|
+|![](https://raw.githubusercontent.com/kon104/tzuka/master/qgis/takarazuka-area-elementary-white.png)|[![](https://raw.githubusercontent.com/kon104/tzuka/master/qgis/takarazuka-area-elementary-heat.png)](https://github.com/kon104/tzuka/blob/master/qgis/takarazuka-area-elementary-heat.png)|
 
 ## 事前準備
 
