@@ -4,10 +4,9 @@
 
 宝塚市を小学校区で区切った単位で可視化してビジュアル的に訴えよう！
 
-|完成イメージ|
-|------------|
-|![](https://raw.githubusercontent.com/kon104/tzuka/master/qgis/takarazuka-area-elementary.png)|
-
+|データマッピング前|完成イメージ|
+|------------------|------------|
+|![](https://raw.githubusercontent.com/kon104/tzuka/master/qgis/takarazuka-area-elementary-white.png)|![](https://raw.githubusercontent.com/kon104/tzuka/master/qgis/takarazuka-area-elementary-heat.png)|
 
 ## 事前準備
 
