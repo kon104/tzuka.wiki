@@ -20,3 +20,5 @@
 
 かきくけこ
 
+- [サンプルCSVデータ](https://raw.githubusercontent.com/kon104/tzuka/master/qgis/takarazuka-area-elementary.csv)
+
